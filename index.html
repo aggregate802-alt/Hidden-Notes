@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Hidden Notes | Student Search Engine</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-left">
+            <div class="logo">Hidden Notes.</div>
+        </div>
+        <div class="header-right">
+            <button id="share-btn" class="icon-btn" aria-label="Share App">
+                <i class="fa-solid fa-share-nodes"></i>
+            </button>
+            <button id="theme-toggle" class="icon-btn" aria-label="Toggle Dark Mode">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <section class="hero">
+            <h1>Find clarity in chaos.</h1>
+            <div class="search-box-wrapper">
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                <input type="text" id="search-input" placeholder="Search topic (e.g., Rotational Motion)...">
+                <button id="search-btn">Search</button>
+            </div>
+        </section>
+
+        <section class="filters">
+            <span class="filter-label">Format:</span>
+            <div class="chip-group" id="format-options">
+                <button class="chip active" data-format="all">All</button>
+                <button class="chip" data-format="pdf"><i class="fa-solid fa-file-pdf"></i> PDF</button>
+                <button class="chip" data-format="drive"><i class="fa-brands fa-google-drive"></i> Drive</button>
+                <button class="chip" data-format="handwritten"><i class="fa-solid fa-pen-fancy"></i> Handwritten</button>
+            </div>
+        </section>
+
+        <section class="categories">
+            <p class="section-title">Select Category</p>
+            <div class="grid" id="category-grid">
+                <div class="card" data-cat="UPSC Civil Services">
+                    <div class="icon-box">🏛️</div>
+                    <h3>UPSC</h3>
+                </div>
+                <div class="card" data-cat="NEET Medical">
+                    <div class="icon-box">🩺</div>
+                    <h3>NEET</h3>
+                </div>
+                <div class="card" data-cat="JEE Engineering">
+                    <div class="icon-box">⚙️</div>
+                    <h3>JEE</h3>
+                </div>
+                <div class="card" data-cat="Class 12">
+                    <div class="icon-box">📚</div>
+                    <h3>Class 12</h3>
+                </div>
+                <div class="card" data-cat="Class 11">
+                    <div class="icon-box">📘</div>
+                    <h3>Class 11</h3>
+                </div>
+                <div class="card" data-cat="Class 10">
+                    <div class="icon-box">📙</div>
+                    <h3>Class 10</h3>
+                </div>
+                <div class="card" data-cat="Class 9">
+                    <div class="icon-box">📖</div>
+                    <h3>Class 9</h3>
+                </div>
+            </div>
+        </section>
+
+        <div class="spacer-bottom"></div>
+    </main>
+
+    <div class="ad-banner">
+        <span class="ad-text">Sponsored by <strong>Developer Aj</strong></span>
+        </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
